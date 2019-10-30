@@ -4,7 +4,7 @@ Cette page détaillera comment initialisé sont projet avec un dépôt git déj�
 
 #  Etape 2 : Ouvrir le menu Window/Show View/Other
 Choisir Git/Git Repositories puis cliquer sur OPEN. 
-Une fenêtre s'affichera alors dans laquelle il faut renseigner l'adresse du dépôt git que l'on souhaite ouvrir. Il faut également renseigner sont identifiant et mot de passe GitHub si il s'agit d'un dépôt sur GitHub.
+Une fenêtre s'affichera alors dans laquelle il faut renseigner l'adresse du dépôt git. Il faut également renseigner sont identifiant et mot de passe GitHub.
 Normalement en bas à gauche de la page d'Eclipse, s'affichera alors le dépôt git.
 
 # Etape 3 : Ouvrir le dépôt git comme projet dans Eclipse.
